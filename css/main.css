@@ -37,20 +37,6 @@ a{
     left: 25%;
 }
 
-#interactiveBg::before {
-    content: "";
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    position: absolute;
-    background-image:  url('../assets/images/sign.jpg');
-    background-size: cover;
-    background-position: 50% 50%;
-    background-repeat: no-repeat ;
-    z-index: -1;
-}
-
 #interactiveBg.animated {
     -webkit-animation: filter-animation .05s infinite;
   }
